@@ -1,0 +1,2 @@
+## 11-04-2019
+Idag har jag skrivit klart vad hemsidan ska innehålla och påbörjat ER-Diagrammet. Jag var inte i skolan idag eftersom jag känner mig förskyld. Jag kommer imorgon bara för att vara med på lektionen på eftermiddagen eftersom jag fortfarande inte mår bra. Men alla lektioner är viktiga så jag får helt enkelt bita ihop imorgon.
