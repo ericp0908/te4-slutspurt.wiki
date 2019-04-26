@@ -3,3 +3,6 @@ Idag har jag skrivit klart vad hemsidan ska innehålla och påbörjat ER-Diagram
 
 ##24-04-2019
 Idag har jag fått hjälp av Daniel att sätta upp databas och början till hemsidan. Vi satta upp några constraints mellan Bilder, Posts och Users. Imorgon ska jag börja skriva "riktig" php kod för att få hemsidan att prata med databasen. 
+
+##25-04-2019
+Idag har jag bekantat mig mer med PHP kod och skrivit en del utav a koden som ska användas. Jag hade några problem som gjorde att sidan inte funkade med dom hittade Daniel snabbt så lösta vi dom. Det saknades någon Parantes och något semikolon här och där. Annars har det gått bra idag.
