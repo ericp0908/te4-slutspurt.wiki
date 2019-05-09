@@ -9,3 +9,7 @@ Idag har jag bekantat mig mer med PHP kod och skrivit en del utav a koden som sk
 
 ## 29-04-2019
 Idag har jag jobbat med implementera POST REDIRECT GET. Inte färdig med det än men jag kommer framåt.
+
+## 09-04-2019
+Idag har jag med hjälp av Daniel lyckats visa en användares Posts när dom har loggat in. Det är också mycket smidigare att hämta saker ur databasen eftersom vi skapade en funktion som Ansluter till databasen och hämtar det som vi vill hämta ur databasen. Så nu istället för att Define:a databasnamn, inlogg och allt sådan så skriver man bara "db_execute(<sql kod här>); så hämtar den det.
+Imorrn ska jag lägga in ett formulär för att lägga in Posts i databasen
